@@ -1,0 +1,113 @@
+# Kaam Kaaj Tools
+
+> Free online calculators, converters and utility tools for India. Works in the browser on mobile and desktop, no signup. Results are estimates; verify important financial, tax or legal decisions with an official source.
+
+## Finance
+- [SIP Calculator](https://www.kaamtools.in/sip-calculator): Calculate estimated SIP returns, total investment and future value with our free online SIP calculator. Compare monthly investment and return scenarios.
+- [Discount Calculator](https://www.kaamtools.in/discount-calculator): Calculate discount amount, discounted price, final sale price and offer percentage online. Use this free discount price calculator for shopping, sales and.
+- [EMI Calculator](https://www.kaamtools.in/emi-calculator): Calculate monthly loan EMI, total interest and total repayment from loan amount, annual interest rate and tenure.
+- [GST Calculator](https://www.kaamtools.in/gst-calculator): Calculate GST amount, net price and gross price for India. Add or remove 5%, 12%, 18%, 28% GST online free. Simple GST calculator for invoices and shopping.
+- [Percentage Calculator](https://www.kaamtools.in/percentage-calculator): Calculate percentage, percentage increase, percentage decrease and percentage change online.
+- [Tip Calculator](https://www.kaamtools.in/tip-calculator): Free tip calculator for restaurants and delivery. Enter bill amount and tip percent (10%, 15%, 20%) — get tip amount, total and per-person split in rupees.
+- [Simple Loan](https://www.kaamtools.in/loan-calculator): Estimate loan repayment and interest using a simple free online loan calculator. Compare principal, interest rate and repayment period.
+- [Currency Converter](https://www.kaamtools.in/currency-converter): Convert currencies online using available exchange-rate data. Check international currency values for India, Gulf countries, Europe, Africa, Australia and.
+
+## Text
+- [Text Formatter](https://www.kaamtools.in/text-formatter): Clean and format text online with tools for changing case, removing extra spaces and preparing text for documents, forms and captions.
+- [Word Counter](https://www.kaamtools.in/word-counter): Count words and characters online and estimate reading time with this free word counter for essays, applications, captions and documents.
+- [Lorem Ipsum Generator](https://www.kaamtools.in/lorem-ipsum-generator): Generate lorem ipsum placeholder text for mockups and design. Free lorem ipsum generator.
+
+## Security
+- [Password Generator](https://www.kaamtools.in/password-generator): Generate unique random passwords with customizable length and character options using this free browser-based password generator.
+
+## Date
+- [Age Calculator](https://www.kaamtools.in/age-calculator): Calculate exact age from date of birth in years, months and days with this free online age calculator.
+- [Date Difference](https://www.kaamtools.in/date-difference-calculator): Calculate the duration and number of days between two dates with this free online date difference calculator.
+
+## Health
+- [BMI Calculator](https://www.kaamtools.in/bmi-calculator): Calculate Body Mass Index from height and weight with this free BMI calculator. Use the result as a general screening measure.
+
+## QR
+- [QR Generator](https://www.kaamtools.in/qr-code-generator): Create a free QR code for a URL or text directly in your browser. Generate, test and download your QR code as an image.
+
+## Converter
+- [Unit Converter](https://www.kaamtools.in/unit-converter): Convert common units for length, weight, temperature, area, volume and speed. Choose source and target units to calculate a quick conversion online.
+- [Color Converter](https://www.kaamtools.in/color-converter): Convert supported color values between common formats with this free online color converter for design and development work.
+- [Land Area Converter](https://www.kaamtools.in/land-area-converter): Convert bigha, kanal, acre, square feet and more with this free land area converter used for Indian land records.
+- [Indian Weight Converter](https://www.kaamtools.in/indian-weight-converter): Convert ser to gram, tola to gram, maund to kg, ratti and masha online. Free Indian weight converter with conversion table.
+
+## Image/PNG/PDF
+- [Image Converter](https://www.kaamtools.in/image-converter): Convert JPG to PNG, PNG to JPG, JPG to WebP and WebP to JPG online free. Batch convert multiple images, adjust JPG/WebP quality and download files in your.
+- [Image Compressor](https://www.kaamtools.in/image-compressor): Compress JPG, PNG and WebP images online free. Reduce photo size to a target KB, resize or crop images, adjust quality and download on mobile or desktop.
+- [JPG & PNG to PDF](https://www.kaamtools.in/images-to-pdf): Convert JPG, JPEG, PNG and WebP images to one PDF online free. Add multiple photos, arrange page order, preview the document and download a multi-page PDF.
+- [Text to PDF](https://www.kaamtools.in/text-to-pdf): Convert plain text, notes and documents into a clean PDF online free. Set font size and margins, preview the pages and download your PDF without installing.
+- [PDF to JPG / PNG](https://www.kaamtools.in/pdf-to-image): Convert PDF pages to JPG or PNG images online free. Choose output format and image quality, then download individual pages or a ZIP of converted images.
+- [Image to Excel Converter](https://www.kaamtools.in/image-to-excel): Convert photos of tables, invoices and marksheets into an Excel XLSX workbook. Browser-based OCR extracts rows from one or more images for editing in.
+- [Image to Text (OCR)](https://www.kaamtools.in/image-to-text): Extract editable text from photos, screenshots and scanned documents with this free image to text OCR tool.
+- [ZIP to PDF Converter](https://www.kaamtools.in/zip-to-pdf): Convert a ZIP archive containing JPG, JPEG, PNG, WebP or GIF images into one multi-page PDF.
+
+## Documents
+- [Text to Word](https://www.kaamtools.in/text-to-word): Turn plain text and notes into an editable Microsoft Word DOCX document online. Choose font size and download the Word file directly to your device.
+- [PDF to Word](https://www.kaamtools.in/pdf-to-word): Convert text-based and scanned PDF files into editable Word DOCX online. Extract PDF text, use OCR for scanned pages, select pages and download an editable.
+- [PDF to Excel](https://www.kaamtools.in/pdf-to-excel): Convert PDF tables and text into an editable Excel XLSX workbook online. Extract selectable PDF text into spreadsheet rows, choose pages and download the.
+- [PDF to Text](https://www.kaamtools.in/pdf-to-text): Extract selectable text from PDF pages and download it as a TXT file online. Scanned PDFs can use English or Hindi OCR in your browser.
+- [Salary Slip Generator](https://www.kaamtools.in/salary-slip-generator): Generate a simple salary slip / payslip online for India. Free salary slip generator, download ready.
+- [Invoice Generator](https://www.kaamtools.in/invoice-generator): Create and download a simple invoice online. Free invoice generator for freelancers and small business.
+
+## Video
+- [Video Compressor](https://www.kaamtools.in/video-compressor): Compress video to MP4 online free in your browser. Gallery-friendly H.264 MP4 for WhatsApp, Reels and phone gallery. Optional trim, presets, progress.
+
+## Developer
+- [JSON Formatter](https://www.kaamtools.in/json-formatter): Format, beautify, minify and validate JSON directly in your browser with this free online JSON formatter and validator.
+- [Base64 Encoder & Decoder](https://www.kaamtools.in/base64-encoder-decoder): Encode text to Base64 or decode Base64 to text in your browser. Free Base64 encoder decoder.
+- [Hash Generator](https://www.kaamtools.in/hash-generator): Generate MD5, SHA-1 and SHA-256 hashes from text in your browser. Free hash generator.
+- [CSS Box Shadow Generator](https://www.kaamtools.in/css-box-shadow-generator): Create CSS box-shadow values visually and copy the code. Free CSS box shadow generator.
+
+## Image/Design
+- [Image Resizer](https://www.kaamtools.in/image-resizer): Resize JPG, PNG and WebP images online by entering custom width and height in pixels. Keep the aspect ratio and download the resized photo directly in your.
+- [SVG to PNG](https://www.kaamtools.in/svg-to-png): Convert SVG graphics to PNG images in your browser. Free SVG to PNG converter.
+- [Color Palette Generator](https://www.kaamtools.in/color-palette-generator): Generate pleasing color palettes for design and UI. Free online color palette generator.
+
+## Utility
+- [Stopwatch & Timer](https://www.kaamtools.in/stopwatch-timer): Simple online stopwatch and countdown timer. Free stopwatch for study and workouts.
+- [World Clock](https://www.kaamtools.in/world-clock): Check current time across world time zones. Free online world clock.
+
+## Math
+- [Scientific Calculator](https://www.kaamtools.in/scientific-calculator): Scientific calculator with advanced functions in your browser. Free online scientific calculator.
+
+## Other
+- [Random Number](https://www.kaamtools.in/random-number-generator): Generate a random number within a chosen minimum and maximum range with this simple free online random number generator.
+
+## Government
+- [Income Tax Calculator](https://www.kaamtools.in/income-tax-calculator): Calculate income tax liability for India under new and old regime. Free online income tax calculator with deductions estimate.
+- [Pension Calculator](https://www.kaamtools.in/pension-calculator): Estimate monthly pension and see how the Unified Pension Scheme (UPS) assured payout works for government employees.
+- [DA Arrears Calculator](https://www.kaamtools.in/da-arrears-calculator): Estimate DA arrears from basic pay and DA percentage changes. Free DA arrears calculator.
+- [8th Pay Commission Calculator](https://www.kaamtools.in/8th-pay-commission-calculator): Rough estimate calculator related to 8th pay commission pay levels. For planning only.
+
+## Business
+- [Profit & Loss Calculator](https://www.kaamtools.in/profit-loss-calculator): Calculate profit or loss from cost and selling price. Free profit and loss calculator.
+- [ROI Calculator](https://www.kaamtools.in/roi-calculator): Calculate return on investment (ROI) percentage and profit. Free ROI calculator.
+- [Freelance Rate Calculator](https://www.kaamtools.in/freelance-rate-calculator): Estimate freelance hourly or project rate from target income and hours. Free freelance rate calculator.
+- [Labour Wage Calculator](https://www.kaamtools.in/labour-wage-calculator): Calculate labour wages from daily rate and days worked. Free labour wage calculator.
+- [Contract Margin Calculator](https://www.kaamtools.in/contract-margin-calculator): Calculate contractor margin, profit and selling price from cost. Free contract margin calculator.
+
+## Loans
+- [Home Loan EMI](https://www.kaamtools.in/home-loan-emi-calculator): Calculate home loan EMI, total interest and repayment for a housing loan. Adjust loan amount, interest rate and tenure, and compare indicative bank-rate.
+- [Personal Loan EMI](https://www.kaamtools.in/personal-loan-emi-calculator): Calculate personal loan EMI and total payable amount. Free personal loan EMI calculator.
+- [Car Loan EMI](https://www.kaamtools.in/car-loan-emi-calculator): Calculate car loan EMI, interest and total cost. Free auto loan EMI calculator.
+- [Education Loan EMI](https://www.kaamtools.in/education-loan-emi-calculator): Calculate education loan EMI including the moratorium period (course duration plus grace). See total interest and repayment.
+- [Credit Card EMI](https://www.kaamtools.in/credit-card-emi-calculator): Calculate credit card EMI for purchases and outstanding. Free credit card EMI calculator.
+- [Loan Comparison](https://www.kaamtools.in/loan-comparison): Compare up to three loan offers by amount, interest rate and tenure. Check estimated EMI, total interest and total repayment side by side before choosing an.
+- [Loan Eligibility](https://www.kaamtools.in/loan-eligibility-calculator): Check loan eligibility using FOIR. Enter income and existing EMIs to see the maximum EMI and loan amount a bank may approve.
+- [Loan Prepayment](https://www.kaamtools.in/loan-prepayment-calculator): Estimate interest savings and possible tenure reduction when you make a lump-sum part payment on an outstanding loan.
+
+## Education
+- [CGPA to Percentage](https://www.kaamtools.in/cgpa-to-percentage): Convert CGPA to percentage with common university formulas. Free CGPA to percentage calculator.
+- [CGPA Calculator](https://www.kaamtools.in/cgpa-calculator): Calculate CGPA from semester grade points and credits. Free online CGPA calculator.
+- [GPA Calculator](https://www.kaamtools.in/gpa-calculator): Calculate GPA from grades and credit hours. Free online GPA calculator.
+- [Marks Percentage](https://www.kaamtools.in/marks-percentage-calculator): Calculate percentage of marks from scored and total marks. Free marks percentage calculator.
+
+## Energy
+- [Solar Panel Load Calculator](https://www.kaamtools.in/solar-panel-load-calculator): Estimate solar panel capacity, battery bank size and inverter size from your electrical load and usage.
+- [Battery Backup Time Calculator](https://www.kaamtools.in/battery-backup-time-calculator): Calculate inverter or UPS battery backup time from battery Ah, voltage, load in watts and efficiency. Includes a 150Ah backup chart.
+- [Cable Size Calculator](https://www.kaamtools.in/wire-cable-size-calculator): Find cable size from kW, voltage and phase. Free wire size calculator with current, voltage drop and copper cable chart for India.
