@@ -6,7 +6,7 @@
 - [SIP Calculator](https://www.kaamtools.in/sip-calculator): Calculate estimated SIP returns, total investment and future value with our free online SIP calculator. Compare monthly investment and return scenarios.
 - [Discount Calculator](https://www.kaamtools.in/discount-calculator): Calculate discount amount, discounted price, final sale price and offer percentage online. Use this free discount price calculator for shopping, sales and.
 - [EMI Calculator](https://www.kaamtools.in/emi-calculator): Calculate monthly loan EMI, total interest and total repayment from loan amount, annual interest rate and tenure.
-- [GST Calculator](https://www.kaamtools.in/gst-calculator): Calculate GST amount, net price and gross price for India. Add or remove 5%, 12%, 18%, 28% GST online free. Simple GST calculator for invoices and shopping.
+- [GST Calculator](https://www.kaamtools.in/gst-calculator): Calculate GST amount, net price and gross price for India. Add or remove GST at any rate such as 5%, 18% or 40%.
 - [Percentage Calculator](https://www.kaamtools.in/percentage-calculator): Calculate percentage, percentage increase, percentage decrease and percentage change online.
 - [Tip Calculator](https://www.kaamtools.in/tip-calculator): Free tip calculator for restaurants and delivery. Enter bill amount and tip percent (10%, 15%, 20%) — get tip amount, total and per-person split in rupees.
 - [Simple Loan](https://www.kaamtools.in/loan-calculator): Estimate loan repayment and interest using a simple free online loan calculator. Compare principal, interest rate and repayment period.
@@ -94,7 +94,7 @@
 ## Loans
 - [Home Loan EMI](https://www.kaamtools.in/home-loan-emi-calculator): Calculate home loan EMI, total interest and repayment for a housing loan. Adjust loan amount, interest rate and tenure, and compare indicative bank-rate.
 - [Personal Loan EMI](https://www.kaamtools.in/personal-loan-emi-calculator): Calculate personal loan EMI and total payable amount. Free personal loan EMI calculator.
-- [Car Loan EMI](https://www.kaamtools.in/car-loan-emi-calculator): Calculate car loan EMI, interest and total cost. Free auto loan EMI calculator.
+- [Car Loan EMI](https://www.kaamtools.in/car-loan-emi-calculator): Calculate car loan EMI with a down payment. See loan amount, monthly EMI, total interest and total cost for your on-road price.
 - [Education Loan EMI](https://www.kaamtools.in/education-loan-emi-calculator): Calculate education loan EMI including the moratorium period (course duration plus grace). See total interest and repayment.
 - [Credit Card EMI](https://www.kaamtools.in/credit-card-emi-calculator): Calculate credit card EMI for purchases and outstanding. Free credit card EMI calculator.
 - [Loan Comparison](https://www.kaamtools.in/loan-comparison): Compare up to three loan offers by amount, interest rate and tenure. Check estimated EMI, total interest and total repayment side by side before choosing an.
