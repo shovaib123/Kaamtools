@@ -85,7 +85,16 @@
 <meta name="twitter:image" content="https://www.kaamtools.in/logo.jpg">
 <meta name="twitter:image:alt" content="Kaam Kaaj Tools logo">
 <title>Text to Word Converter — Create DOCX Online Free</title>
-<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="/tailwind.css" id="kk-tw">
+<script>
+(function(){
+  function useCDN(){ if(window.__kkTW) return; window.__kkTW=1; var s=document.createElement('script'); s.src='https://cdn.tailwindcss.com'; document.head.appendChild(s); }
+  var l=document.getElementById('kk-tw'); if(l) l.addEventListener('error',useCDN);
+  document.addEventListener('DOMContentLoaded',function(){
+    try{ var p=document.createElement('div'); p.className='hidden'; document.body.appendChild(p); var ok=getComputedStyle(p).display==='none'; document.body.removeChild(p); if(!ok) useCDN(); }catch(e){}
+  });
+})();
+</script>
 <!-- heavy libs load on demand for faster first paint -->
 <script defer>document.addEventListener('DOMContentLoaded',function(){if(window.pdfjsLib){pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";}});</script>
 <style>
