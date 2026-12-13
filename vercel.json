@@ -13,5 +13,9 @@
       "destination": "https://www.kaamtools.in/$1",
       "permanent": true
     }
-  ]
+  ],
+  "framework": null,
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
 }
