@@ -1,0 +1,11 @@
+{
+  "name": "kaamtools",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.js -i tw-input.css -o tailwind.css --minify && node copy-dist.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
