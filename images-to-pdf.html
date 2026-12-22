@@ -3438,6 +3438,7 @@ async function imagesToPDF(){
     const name='kaam-kaaj-images-to-pdf.pdf';
     rememberFile('imagePDF',blob,name);
     setR('pdfResult',`<b>${files.length} image(s)</b> converted into <b>${files.length} PDF page(s)</b>.${fileActions('imagePDF')}`);
+    $('pdfResult').scrollIntoView({behavior:'smooth',block:'center'});
   }catch(e){setR('pdfResult','Could not create the PDF. Please use valid JPG, PNG or WEBP images.');}
 }
 
